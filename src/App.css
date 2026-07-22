@@ -1,0 +1,27 @@
+body {
+    margin:0%;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: bisque;
+}
+.header {
+    background-color: rgb(126, 33, 147);
+    text-align: center;
+    padding: 20px;
+}
+.header h1{
+    margin: 0;
+}
+.header p{
+    margin-top: 5px;
+    text-decoration-color: rgb(45, 59, 19);
+}
+button {
+    background-color: black;
+    color: aliceblue;
+    border-radius: 5px;
+    border: 0cap;
+    padding: 15 px;
+    cursor: auto;
+
+}
+
